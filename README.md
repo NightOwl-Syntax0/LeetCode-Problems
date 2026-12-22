@@ -94,3 +94,11 @@ This repository contains my solutions to LeetCode problems, implemented using \*
 
 ⭐ If you find this repository useful, feel free to explore it!
 
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/NightOwl-Syntax0/LeetCode-Problems/tree/master/0175-combine-two-tables) |
+<!---LeetCode Topics End-->
