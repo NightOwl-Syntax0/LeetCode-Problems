@@ -101,4 +101,5 @@ This repository contains my solutions to LeetCode problems, implemented using \*
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/NightOwl-Syntax0/LeetCode-Problems/tree/master/0175-combine-two-tables) |
+| [1757-recyclable-and-low-fat-products](https://github.com/NightOwl-Syntax0/LeetCode-Problems/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
